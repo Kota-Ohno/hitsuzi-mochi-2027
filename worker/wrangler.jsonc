@@ -1,0 +1,24 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "hitsuzi-mochi-api",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-25",
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1
+    },
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 0.2
+    }
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "hitsuzi-mochi-db",
+      "database_id": "204eeef7-9510-4167-90c9-035567559871"
+    }
+  ]
+}

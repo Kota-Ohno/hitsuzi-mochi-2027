@@ -1,0 +1,7 @@
+node_modules/
+dist/
+uiux_shots/
+*.log
+.DS_Store
+.wrangler/
+.dev.vars
